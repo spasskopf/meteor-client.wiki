@@ -2,7 +2,7 @@ Welcome to the meteor-client wiki!
 Hello we added AutoTrade and DiamondFinder
 
 # Autotrade:
-Doesn´t work currently
+Automatically Trades with Villagers
 
 # Diamondfinder:
 Now works also on spasskopfs machine
